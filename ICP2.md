@@ -24,6 +24,7 @@ Input:
 
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Hadoop/ICP2/Documentation/NCinput.PNG?raw=true)
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Hadoop/ICP2/Documentation/2.PNG?raw=true)
+
 Output:
 
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Hadoop/ICP2/Documentation/NCoutput.PNG?raw=true)
