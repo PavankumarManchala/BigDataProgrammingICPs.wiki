@@ -12,8 +12,9 @@ Suppose we have a i x j matrix M, whose element in row i and column j will be de
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Hadoop/ICP3/Destination/matrix1.png?raw=true)
 
 Inputs and Outputs.
+![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Hadoop/ICP3/Destination/matrixinput.png?raw=true)
+
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Hadoop/ICP3/Destination/matrix2.png?raw=true)
 
-![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Hadoop/ICP3/Destination/matrixinput.png?raw=true)
 
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Hadoop/ICP3/Destination/matrixoutput.png?raw=true)
