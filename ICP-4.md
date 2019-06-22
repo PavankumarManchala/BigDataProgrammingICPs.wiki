@@ -46,7 +46,7 @@ Query-5: Which country got medals for Shooting, year wise classification?
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Hadoop/ICP4/16.png)
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Hadoop/ICP4/17.png)
 
-Bonus question: To perform join operation on one of the dataset
+**### Bonus question:** To perform join operation on one of the dataset
 
 creating table petrol1, loading data into petrol1
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Hadoop/ICP4/18.png)
