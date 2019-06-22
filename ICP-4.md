@@ -6,7 +6,7 @@ Class-Id: 16
 1. creating a table petrol, loading data into the table and perform some queries.
 
 Creating petrol table, loading data into petrol table
-https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Hadoop/ICP4/1.png
+![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Hadoop/ICP4/1.png)
 
 Query-1: What is the total amount of petrol in volume sold by every distributor?
 https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Hadoop/ICP4/2.png
