@@ -41,17 +41,12 @@ Part-2:
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Hadoop/ICP5/16.PNG?raw=true)
 
 2. Check the hive warehouse using the command shown below.
-
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Hadoop/ICP5/17.PNG?raw=true)
 
-
 3. Create a new table employee in mysql.
-
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Hadoop/ICP5/18.PNG?raw=true)
 
-
 4. Exporting table to mysql employee through sqoop.
-
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Hadoop/ICP5/19.PNG?raw=true)
 
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Hadoop/ICP5/20.PNG?raw=true)
