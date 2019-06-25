@@ -15,3 +15,9 @@ https://umkc.box.com/s/bcurc4qjbpx5hpb7pni8950os78enf0e
 ### **Task:**
 Use the Datasets and load it in hadoop hdfs, append the second file to first file and display it.
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Hadoop/ICP1/Documentation/commands.PNG?raw=true)
+
+Here is the Shakespeare.txt in Hue visualization after appending the data of word_list.txt
+![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Hadoop/ICP1/Documentation/shakespeare.PNG?raw=true)
+
+This is the word_list.txt dataset end part in Hue.
+![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Hadoop/ICP1/Documentation/word_list.PNG?raw=true)
