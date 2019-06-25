@@ -26,7 +26,7 @@ Input Matrix-2:
 
 Input matrix folder in Hue:
 
-![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Hadoop/ICP3/Documentation/matrixinput.PNG?raw=true)
+![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Hadoop/ICP3/Documentation/matrixinput.png?raw=true)
 
 Matrix multiplication output:
 
