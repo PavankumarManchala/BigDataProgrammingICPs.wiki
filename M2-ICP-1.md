@@ -20,18 +20,21 @@ Transformations used flatmap, map, sortby and actions used foreach, take.
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Spark/ICP_1/Documentation/1/code_wc.PNG?raw=true)
 
 -----> Input File:
+
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Spark/ICP_1/Documentation/1/input_words_wc.PNG?raw=true)
 
 -----> exit code 0 output:
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Spark/ICP_1/Documentation/1/output_wc.PNG?raw=true)
 
 Q2. Secondary Sorting:
+
 -----> Code:
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Spark/ICP_1/Documentation/2/sortingcode.PNG?raw=true)
 
 Here we split the input by "," and used the map, after then we used groupbykey, mapvalues in the reducer phase.
 
 ----> Input file:
+
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Spark/ICP_1/Documentation/2/sortinginput.PNG?raw=true)
 
 -----> pairs RDD output:
@@ -46,7 +49,11 @@ Here we split the input by "," and used the map, after then we used groupbykey, 
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Spark/ICP_1/Documentation/2/val_y_output.PNG?raw=true)
 
 Bonus:
+
 ----> Code and Output:
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Spark/ICP_1/Documentation/Bonus/charcount.PNG?raw=true)
 
 Here we used collection and hash maps for the frequency count of characters.
+
+Video Description:
+https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Spark/ICP_1/ICP1.mp4
