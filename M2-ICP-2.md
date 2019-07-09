@@ -8,6 +8,7 @@ Merge Sort Example:
 ![](https://github.com/nimms9/2019_Summer_CSEE5590_Big_Data_Programming/raw/master/M2_ICP2/Documentation/MergeSort/merge_sort_example.JPG)
 
 Merge Sort Output:
+
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Spark/ICP_2/Documentation/ms.PNG?raw=true)
 
 Question 2. Implement BFS using Apache Spark.
