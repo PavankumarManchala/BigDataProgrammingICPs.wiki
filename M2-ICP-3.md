@@ -25,6 +25,7 @@ The output is here:
 ---> Displayed the count of records which are from same state using the GroupBy query on state field.
 
 Output:
+
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Spark/ICP_3/Documents/2.PNG?raw=true)
 
 Task 2:
@@ -33,7 +34,9 @@ Task 2:
 
 --->
 Performed the Join operation by taking the data into two data frames. Joined using the Timestamp field.
+
 Output:
+
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Spark/ICP_3/Documents/4.PNG?raw=true)
 
 --->
@@ -41,11 +44,14 @@ Displayed the Maximum and Average values present in the Age column by using the 
 
 --->
 Displayed the 13th row in the data.
+
 Output:
+
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Spark/ICP_3/Documents/5.PNG?raw=true)
 
 
 Output:
+
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Spark/ICP_3/Documents/3.PNG?raw=true)  
 
 Bonus:
@@ -55,6 +61,9 @@ Bonus:
 Defined ParseLine method which splits the fields by comma separator and converts the integer values to strings using .toString() method.
 
 The dataset is mapped and converted to Data Frame and plotted the values.
+
 Output:
+
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Spark/ICP_3/Documents/parseline.PNG?raw=true)
+
 In the above method, I displayed the sample fields of the data set.
