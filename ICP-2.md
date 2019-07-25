@@ -31,3 +31,8 @@ The input file is provided with certain numbers with various frequencies and sep
 Output:
 The occurrence of odd and even numbers displayed individually.
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Hadoop/ICP2/Documentation/output_icp.PNG?raw=true)
+
+
+ICP2 video explanation: https://drive.google.com/open?id=1rvYvbmOHZBDQdEUQ9ArmSq3a862vSkU3
+
+All ICPs videos link: https://drive.google.com/open?id=1racqWkfI10T-CpLYEDYCvJRSRhhLGsWL
