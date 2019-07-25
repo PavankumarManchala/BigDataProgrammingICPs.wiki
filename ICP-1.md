@@ -21,3 +21,8 @@ Here is the Shakespeare.txt in Hue visualization after appending the data of wor
 
 This is the word_list.txt dataset end part in Hue.
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Hadoop/ICP1/Documentation/word_list.PNG?raw=true)
+
+
+ICP vidoe explanation: https://drive.google.com/open?id=19zCcfC0hrZxVMLsL7a3o5hvfs-NiQ20w
+
+All ICPs videos link: https://drive.google.com/open?id=1racqWkfI10T-CpLYEDYCvJRSRhhLGsWL
