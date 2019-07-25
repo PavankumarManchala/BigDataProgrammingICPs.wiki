@@ -55,5 +55,10 @@ Bonus:
 
 Here we used collection and hash maps for the frequency count of characters.
 
-Video Description:
+**M2 ICP1 video explanation:** https://drive.google.com/open?id=1Q25KaGNybpWHiICeoOAeNKgk9iE-AqXF
+         or
 https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Spark/ICP_1/ICP1.mp4
+
+
+**All ICPs videos link:** https://drive.google.com/open?id=1racqWkfI10T-CpLYEDYCvJRSRhhLGsWL
+
