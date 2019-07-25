@@ -103,6 +103,6 @@ https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Hadoop/
 https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Hadoop/ICP5/38.PNG?raw=true
 
 
-ICP5 video explanation: https://drive.google.com/open?id=1WZdvlV94I5uomjXRFqpq20Nq76uy1NG3
+**ICP5 video explanation:** https://drive.google.com/open?id=1WZdvlV94I5uomjXRFqpq20Nq76uy1NG3
 
-All ICPs videos link: https://drive.google.com/open?id=1racqWkfI10T-CpLYEDYCvJRSRhhLGsWL
+**All ICPs videos link:** https://drive.google.com/open?id=1racqWkfI10T-CpLYEDYCvJRSRhhLGsWL
