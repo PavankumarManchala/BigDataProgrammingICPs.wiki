@@ -17,3 +17,10 @@ BFS(Breadth First Search) Example:
 
 BFS Output:
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Spark/ICP_2/Documentation/bfs.PNG?raw=true)
+
+**M2 ICP2 video explanation:** https://drive.google.com/open?id=13g6SK3OMBQGW_KeqIckyD76zoEp6rf7Y
+
+or
+
+https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Spark/ICP_2/ICP2.mp4
+**All ICPs videos link:** https://drive.google.com/open?id=1racqWkfI10T-CpLYEDYCvJRSRhhLGsWL
