@@ -54,11 +54,11 @@ https://github.com/PavankumarManchala/BigDataProgrammingICPs/tree/master/Spark/I
 Outputs:
 https://github.com/PavankumarManchala/BigDataProgrammingICPs/tree/master/Spark/ICP_7/Documentation
 
-Video Explanation: 
+**M2 ICP7 Video Explanation:** 
 https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Spark/ICP_7/ICP7.mp4
 
-Drive link for video explanation:
+**Drive link for video explanation:**
 https://drive.google.com/open?id=1zPA-aZbEsXBgRxI9fOm4NdAOW3Pfr8cw
 
-All ICPs videos:
+**All ICPs videos:**
 https://drive.google.com/open?id=1racqWkfI10T-CpLYEDYCvJRSRhhLGsWL
