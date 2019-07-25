@@ -31,3 +31,8 @@ Input matrix folder in Hue:
 Matrix multiplication output:
 
 ![](https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Hadoop/ICP3/Documentation/matrixoutput.png?raw=true)
+
+
+ICP vidoe explanation: https://drive.google.com/open?id=18MvfGpaC0h5V4O7SG5gVEU6xLZKrB9qk
+
+All ICPs videos link: https://drive.google.com/open?id=1racqWkfI10T-CpLYEDYCvJRSRhhLGsWL
