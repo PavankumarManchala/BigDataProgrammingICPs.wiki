@@ -57,3 +57,7 @@ https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Hadoop/
 Performing left outer join using distributer_id:
 https://github.com/PavankumarManchala/BigDataProgrammingICPs/blob/master/Hadoop/ICP4/20.png
 
+
+ICP4 video explanation: https://drive.google.com/open?id=1sE_iQDEmi5f9bQKQ1KT21fCrQo_A5hqs
+
+All ICPs videos link: https://drive.google.com/open?id=1racqWkfI10T-CpLYEDYCvJRSRhhLGsWL
